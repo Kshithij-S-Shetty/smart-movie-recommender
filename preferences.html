@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Select Your Preferences</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-body">
+
+    <div class="preferences-container">
+
+        <h1 class="page-title">Select Your Movie Preferences</h1>
+
+        <form id="preferenceForm" class="preferences-form">
+
+            <!-- Genre -->
+            <div class="form-group">
+                <label>Genres</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" value="Action"> Action</label>
+                    <label><input type="checkbox" value="Drama"> Drama</label>
+                    <label><input type="checkbox" value="Comedy"> Comedy</label>
+                    <label><input type="checkbox" value="Sci-Fi"> Sci-Fi</label>
+                    <label><input type="checkbox" value="Thriller"> Thriller</label>
+                    <label><input type="checkbox" value="Romance"> Romance</label>
+                </div>
+            </div>
+
+            <!-- Mood -->
+            <div class="form-group">
+                <label>Mood</label>
+                <select id="mood">
+                    <option value="Happy">Happy</option>
+                    <option value="Dark">Dark</option>
+                    <option value="Emotional">Emotional</option>
+                    <option value="Inspiring">Inspiring</option>
+                    <option value="Exciting">Exciting</option>
+                </select>
+            </div>
+
+            <!-- IMDb Rating -->
+            <div class="form-group">
+                <label>Minimum IMDb Rating</label>
+                <input type="number" id="rating" min="0" max="10" step="0.1" value="7">
+            </div>
+
+            <!-- Duration -->
+            <div class="form-group">
+                <label>Maximum Duration (minutes)</label>
+                <input type="number" id="duration" value="150">
+            </div>
+
+            <!-- Release Year -->
+            <div class="form-group">
+                <label>Minimum Release Year</label>
+                <input type="number" id="year" value="2000">
+            </div>
+
+            <!-- Language -->
+            <div class="form-group">
+                <label>Language</label>
+                <select id="language">
+                    <option value="English">English</option>
+                    <option value="Hindi">Hindi</option>
+                    <option value="Korean">Korean</option>
+                </select>
+            </div>
+
+            <button type="submit" class="recommend-btn">
+                Get Recommendations
+            </button>
+
+        </form>
+
+    </div>
+    <script type="module" src="js/controllers/preferenceController.js"></script>
+
+</body>
+</html>
